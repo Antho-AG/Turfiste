@@ -1,45 +1,50 @@
 {
-  "generatedAt": "2026-10-05T11:11:08.322Z",
+  "generatedAt": "2026-10-12T11:39:19.601Z",
   "daysScanned": 60,
   "racesProcessed": 9,
   "drivers": {
-    "ABRIVARD|A": {
-      "courses": 4,
+    "THOMAIN|D": {
+      "courses": 5,
       "victoires": 2,
       "places": 3
     },
-    "RAFFIN|E": {
+    "ABRIVARD|A": {
+      "courses": 5,
+      "victoires": 2,
+      "places": 4
+    },
+    "ROCHARD|B": {
+      "courses": 5,
+      "victoires": 0,
+      "places": 3
+    },
+    "PAU. PH.|P": {
       "courses": 3,
-      "victoires": 1,
+      "victoires": 0,
+      "places": 1
+    },
+    "LAGADEUC|F": {
+      "courses": 3,
+      "victoires": 0,
       "places": 2
-    },
-    "ABRIVARD|M": {
-      "courses": 3,
-      "victoires": 0,
-      "places": 1
-    },
-    "GELORMINI|G": {
-      "courses": 3,
-      "victoires": 0,
-      "places": 1
     },
     "NIVARD|F": {
       "courses": 5,
       "victoires": 0,
       "places": 0
     },
-    "ROCHARD|B": {
+    "GELORMINI|G": {
       "courses": 3,
       "victoires": 0,
-      "places": 2
-    },
-    "THOMAIN|D": {
-      "courses": 4,
-      "victoires": 1,
-      "places": 2
+      "places": 1
     }
   },
   "entraineurs": {
+    "TH.|D": {
+      "courses": 4,
+      "victoires": 1,
+      "places": 2
+    },
     "L.CL.|A": {
       "courses": 3,
       "victoires": 1,
@@ -50,13 +55,8 @@
       "victoires": 0,
       "places": 1
     },
-    "TH.|D": {
-      "courses": 3,
-      "victoires": 0,
-      "places": 1
-    },
     "J.P.|M": {
-      "courses": 4,
+      "courses": 3,
       "victoires": 0,
       "places": 2
     }
